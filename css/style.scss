@@ -1,0 +1,1004 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Regular.eot');
+    src: url('../fontsPoppins-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fontsPoppins-Regular.woff2') format('woff2'),
+        url('../fontsPoppins-Regular.woff') format('woff'),
+        url('../fontsPoppins-Regular.ttf') format('truetype'),
+        url('../fontsPoppins-Regular.svg#Poppins-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*......Root.....*/
+$primey-color: #1fa84f;
+$secondry-color: #404742;
+$nav-color: #626262;
+$bg-color: #eff0ef;
+$white: #fff;
+$footer-white-1: #c5c5c5;
+$footer-white-2: #e1e1e1;
+$footer-bg: #262626;
+$bg-color2: #202020;
+$black: #000;
+$facebook: blue;
+$instagram: #f56040;
+$red: rgb(255, 0, 0);
+$linkedin: #0077B5;
+$input-bg: #eff0ef;
+$yellow: #b8b800;
+$font: 15px;
+
+.container-fluid {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.slide {
+    animation-name: slide;
+    -webkit-animation-name: slide;
+    animation-duration: 1s;
+    -webkit-animation-duration: 2s;
+    visibility: visible;
+}
+
+@keyframes slide {
+    0% {
+        opacity: 0;
+        transform: translateY(70%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+/*...nav...*/
+.custom-nav {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    margin: auto 0px;
+    background: $white;
+    z-index: 10;
+
+    .container {
+        padding: 0px;
+    }
+
+    img {
+        width: 150px;
+    }
+
+    li a {
+        font-size: $font+2;
+        font-weight: bold;
+        color: $nav-color;
+
+        transition: 1s;
+
+        &:hover {
+            background: transparent;
+            color: $primey-color;
+        }
+    }
+
+    .a-act {
+        a {
+
+            color: $primey-color;
+            transform: scale(1.2);
+            transition: 1s;
+
+        }
+    }
+}
+
+/*...Hero Banner...*/
+.head-container,
+.flex {
+    margin-top: 5%;
+
+    div {
+        i {
+            color: $nav-color;
+            background: $bg-color ;
+            padding: 8px 10px;
+            margin-left: 10px;
+            font-size: $font+ 7;
+            border-radius: 3px;
+        }
+
+        h1 {
+            color: $secondry-color;
+            font-weight: bolder;
+            font-size: $font+40;
+            line-height: 65px;
+
+            span {
+                color: $primey-color;
+            }
+
+        }
+
+        p {
+            color: $nav-color;
+            font-size: $font+2;
+            line-height: 35px;
+        }
+
+        button {
+            border: 0px;
+            background: $primey-color;
+            color: $white;
+            font-size: $font+5;
+            padding: 10px 20px;
+            font-weight: bolder;
+            transition: 1s;
+            border-radius: 50px;
+        }
+
+        img {
+            width: 600px;
+        }
+    }
+}
+
+/*....body-container-1....*/
+.headings {
+    h2 {
+        color: $primey-color;
+        font-size: $font+3;
+        font-weight: bolder;
+    }
+
+    h3 {
+        font-size: $font+29;
+        font-weight: bolder;
+        color: $secondry-color;
+        line-height: $font+30 ;
+
+        span {
+            color: $primey-color;
+        }
+    }
+
+    p {
+        color: $nav-color;
+        font-size: $font+2;
+        padding-right: 40%;
+        line-height: 30px;
+    }
+}
+
+.body-container-1 {
+    margin-top: 5%;
+
+    .custom-col {
+        background: $bg-color;
+        border-radius: 5px;
+        padding: 30px 20px;
+        margin-top: 20px;
+
+        i {
+            color: $primey-color;
+            font-size: $font+40;
+        }
+
+        h2 {
+            font-weight: bolder;
+            color: $black;
+            font-size: $font+10;
+        }
+
+        p {
+            padding: 0px;
+            line-height: 30px;
+        }
+
+        a {
+            color: $primey-color;
+            font-size: $font+6;
+            font-weight: bolder;
+
+            i {
+                color: $primey-color;
+                font-size: $font+5;
+            }
+        }
+    }
+}
+
+/*....body-container-2....*/
+.body-container-2 {
+
+    margin-top: 10%;
+
+    div {
+        padding: 0px;
+
+        h3 {
+            line-height: 50px;
+        }
+
+        p {
+            padding: 0px;
+            padding-right: 140px;
+        }
+
+        img {
+            width: 550px;
+        }
+    }
+
+}
+
+/*....body-container-3....*/
+.body-container-3 {
+    gap: 20px;
+
+    div {
+        p {
+            padding: 0px;
+        }
+
+        img {
+            width: 500px;
+        }
+    }
+
+    .custom-col-b3 {
+        background: $bg-color;
+        margin: 10px 0px;
+        padding: 10px 0px;
+        display: flex;
+
+        i {
+            color: $primey-color;
+            font-size: $font+20px;
+            background: none;
+            margin: 0px;
+        }
+
+        h3 {
+            margin: 0px;
+            color: $black;
+            font-size: $font+5;
+
+        }
+
+        & h3:first-child {
+            color: red;
+        }
+    }
+}
+
+/*....body-container-4....*/
+.body-container-4 {
+    margin-top: 10%;
+
+    .custom-col {
+        p {
+            padding: 0px;
+        }
+    }
+
+    .progress {
+        height: 10px;
+        border-radius: 60px;
+
+        .progress-bar {
+            background: $primey-color;
+        }
+    }
+
+    .progress-contant {
+        display: flex;
+        justify-content: space-between;
+
+        p {
+            color: $secondry-color;
+            font-size: $font+3;
+            font-weight: bold;
+        }
+    }
+}
+
+/*....body-container-5....*/
+.body-container-5 {
+    background: $bg-color2;
+    margin: 5% 0px;
+
+    .row {
+        margin: 0px;
+        padding: 30px 55px;
+
+        h2 {
+            color: $primey-color;
+            font-size: $font+35;
+            font-weight: bolder;
+            text-align: center;
+        }
+
+        h3 {
+            color: $white;
+            font-size: $font+10;
+            font-weight: bolder;
+            text-align: center;
+        }
+    }
+}
+
+/*....body-container-6....*/
+.body-container-6 {
+    margin-bottom: 5%;
+
+    .custom-col {
+        background: $bg-color;
+        padding: 30px 20px;
+        border-radius: 3px;
+
+        h4,
+        h5 {
+            color: $primey-color;
+            font-size: $font+35;
+            font-weight: bolder;
+        }
+
+        p {
+            padding: 0px;
+            line-height: 30px;
+        }
+
+        h5 {
+            margin: 15px 0px;
+            color: $black;
+            font-size: $font+15;
+        }
+    }
+}
+
+/*....body-container-7....*/
+.body-container-7 {
+    margin-top: 10%;
+
+    p {
+        margin: 25px 0px 0px 0px;
+        font-size: $font+5;
+        font-weight: bolder;
+
+        span {
+            margin: 0px 25px 0px 0px;
+        }
+    }
+
+    .custom-col {
+        margin: 10px 0px;
+
+        img {
+            width: 100%;
+            min-height: 390px;
+            border-radius: 4px;
+        }
+    }
+}
+
+/*....body-container-8....*/
+.body-container-8 {
+    background: $bg-color;
+    margin: 5% 0px;
+    padding: 40px 80px;
+
+    .custom-col {
+        img {
+            width: 100%;
+            margin: 10px 0px;
+        }
+    }
+}
+
+/*....body-container-9....*/
+.body-container-9 {
+    margin-bottom: 5%;
+
+    .custom-col {
+        text-align: center;
+        background: $bg-color;
+        border-radius: 4px;
+        padding: 30px 10px;
+        margin: 20px 0px;
+
+        h2 {
+            color: $nav-color;
+            font-size: $font+10;
+        }
+
+        h3 {
+            color: $primey-color;
+            font-size: $font+35;
+        }
+
+        p,
+        h4 {
+            padding: 0px;
+            color: $nav-color;
+            font-size: $font+3;
+            margin: 10px 0px;
+        }
+
+        h4 {
+            margin: 20px 0px 30px 0px;
+        }
+
+        .fa-shopping-cart,
+        .fa-money,
+        .fa-usd,
+        .fa-btc {
+            font-size: $font+50;
+            background: transparent;
+        }
+
+        .fa-check-square-o {
+            color: $primey-color;
+            background: transparent;
+        }
+
+        .fa-times-circle-o {
+            color: $red;
+            background: transparent;
+        }
+
+        button {
+            margin: 35px 0px 0px 0px;
+            transition: 1s;
+        }
+    }
+
+    .c-act {
+        .custom-col {
+            background: $primey-color;
+            transition: 1s;
+
+            .fa-shopping-cart,
+            .fa-money,
+            .fa-usd,
+            .fa-btc {
+                color: $white;
+                background: transparent;
+            }
+
+            p,
+            h2,
+            h3,
+            h4 {
+                color: $white;
+
+                i {
+                    background: transparent;
+                    color: $bg-color2 !important;
+                }
+            }
+
+            button {
+                background: $white;
+                color: $primey-color;
+            }
+
+            .fa-times-circle-o {
+                color: $red !important;
+            }
+        }
+    }
+
+
+}
+
+/*....body-container-10....*/
+.body-container-10 {
+    .custom-col {
+        background: $bg-color;
+        padding: 30px 20px;
+        border-radius: 5px;
+        margin-top: 20px;
+
+        .media-left {
+            img {
+                border-radius: 50%;
+                width: 60px !important;
+            }
+        }
+
+        .media-body {
+            padding: 0px 20px;
+
+            h4 {
+                font-size: $font+5;
+                font-weight: bolder;
+            }
+
+            i {
+                color: $yellow;
+                background: transparent;
+                padding: 0px;
+                margin: 0px;
+            }
+        }
+
+        p {
+            padding: 0px;
+        }
+    }
+
+}
+
+/*....body-container-11....*/
+.body-container-11,
+.body-container-12 {
+    .custom-col {
+        background: $bg-color;
+        text-align: center;
+        padding-bottom: 15px;
+        margin-top: 20px;
+
+        img {
+            width: 100%;
+        }
+
+        h4 {
+            font-size: $font+10;
+            font-weight: bolder;
+            margin: 10px 0px;
+        }
+
+        p {
+            font-size: $font;
+            padding: 0px;
+            font-weight: bolder;
+        }
+
+        i {
+            padding: 0px;
+            margin: 0px 5px;
+            font-size: $font+15;
+        }
+    }
+}
+
+/*....body-container-12....*/
+.body-container-12 {
+    .custom-col {
+        text-align: left;
+        border-radius: 5px;
+
+        p {
+            margin: 10px 0px;
+            padding-left: 20px;
+
+            line-height: 30px;
+
+            span {
+                margin: 0px 10px;
+            }
+        }
+
+        h4 {
+            font-weight: bolder;
+            line-height: 45px;
+            padding-left: 20px;
+        }
+
+        a {
+            color: $primey-color;
+            padding-left: 20px;
+            font-weight: bolder;
+            font-size: $font+5;
+        }
+
+        i {
+            font-size: $font+3;
+            color: $primey-color;
+        }
+    }
+}
+
+/*....body-container-13....*/
+.body-container-13 {
+    margin-top: 5%;
+
+    .coolaps {
+        margin-bottom: 25px;
+    }
+
+    .custom-col {
+        img {
+            width: 500px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            background: $bg-color;
+            padding: 10px 20px;
+            border-radius: 10px 10px 0px 0px;
+
+            p {
+                padding: 0px 20px 0px 0px;
+                color: $black;
+                font-weight: bolder;
+                font-size: $font+5;
+            }
+
+            i {
+                color: $primey-color;
+                font-size: $font+5;
+                padding-top: 15px;
+                cursor: pointer;
+                transition: 1s;
+            }
+        }
+
+        .content {
+            padding: 10px;
+            border: 1px solid $bg-color;
+            border-radius: 0px 0px 10px 10px;
+            display: none;
+
+            p {
+                padding: 0px;
+            }
+        }
+    }
+}
+
+/*....body-container-14....*/
+.body-container-14 {
+    .row {
+        margin-top: 3%;
+    }
+
+    .custom-col {
+        h4 {
+            font-size: $font+13;
+            font-weight: bolder;
+        }
+
+        p {
+            padding: 0px;
+            margin: 20px 0px;
+            font-weight: bolder;
+            font-size: $font+5;
+
+            i {
+                color: $primey-color;
+                margin-right: 20px;
+                font-size: $font+20;
+                background: none;
+            }
+
+            .fa-mobile,
+            .fa-map-marker {
+                margin-right: 38px;
+            }
+
+            .fa-instagram {
+
+                margin-right: 30px;
+            }
+        }
+
+        input {
+            width: 92%;
+            background: $input-bg;
+            outline: none;
+            height: 50px;
+            border-radius: 5px;
+            padding: 20px;
+            border: 1px solid white;
+
+            &:focus {
+                box-shadow: 0px 0px 10px $primey-color;
+            }
+        }
+
+        .text {
+            width: 45%;
+            margin: 0px 10px 10px 0px;
+            float: left;
+        }
+
+        textarea {
+            width: 92%;
+            margin: 10px 0px;
+            height: 200px;
+            border-radius: 5px;
+            padding: 20px;
+            background: $input-bg;
+            outline: none;
+            border: 1px solid white;
+
+            &:focus {
+                box-shadow: 0px 0px 10px $primey-color;
+            }
+        }
+    }
+}
+
+/*....body-container-15....*/
+.body-container-15 {
+    margin: 5% auto;
+
+    iframe {
+        width: 100%;
+        height: 500px;
+    }
+}
+
+/*.....footer..........*/
+/*.....footer-container-1.*/
+.footer-container-1 {
+    background: $bg-color2;
+    padding: 30px;
+
+    .custom-col-1 {
+        background: $footer-bg;
+        padding: 20px;
+        border-radius: 5px;
+
+        img {
+            width: 130px;
+        }
+
+        i {
+            color: $white;
+            font-size: $font+5;
+            margin: 0px 1px;
+            background: $primey-color;
+            border-radius: 50%;
+            padding: 10px;
+
+        }
+
+        .fa-facebook-square:hover {
+            color: $facebook;
+        }
+
+        .fa-instagram:hover {
+            color: $instagram;
+        }
+
+        .fa-twitter:hover {
+            color: $black;
+        }
+
+        .fa-youtube-play:hover {
+            color: $red;
+        }
+
+        .fa-linkedin-square:hover {
+            color: $linkedin;
+        }
+    }
+
+    p {
+        color: $footer-white-1;
+        font-size: $font;
+        line-height: 35px;
+    }
+
+    h2 {
+        color: $footer-white-2;
+        font-size: $font+3;
+        font-weight: bolder;
+    }
+
+    a {
+        color: $footer-white-1;
+        font-size: $font;
+        line-height: 40px;
+
+        &:hover {
+            color: $white;
+
+        }
+
+        i {
+            margin: 0px 10px;
+        }
+    }
+
+    .custom-col {
+        margin-top: 15%;
+
+        h2 {
+            margin: 20px 0px;
+        }
+    }
+}
+
+/*.....footer-container-2....*/
+.footer-container-2 {
+    position: relative;
+    background: $bg-color2;
+    padding: 30px;
+    border-top: 1px solid $footer-white-1;
+
+    div {
+        a {
+            color: rgb(115, 115, 115);
+            font-size: $font;
+
+            span {
+                color: $footer-white-2;
+            }
+        }
+
+        .last-a {
+            float: right;
+            color: $footer-white-1;
+        }
+    }
+}
+
+.rotate {
+
+    transform: rotate(-180deg);
+}
+
+.home-arrow {
+    position: absolute;
+    right: 5px;
+    top: 0px;
+    z-index: 30;
+    border-radius: 50%;
+    padding: 10px;
+    background: $primey-color;
+
+    i {
+        color: $primey-color;
+        border-radius: 50%;
+        padding: 10px;
+        background: $white;
+        font-size: $font+5;
+    }
+}
+
+.fa-facebook-square:hover {
+    color: $facebook;
+    cursor: pointer;
+}
+
+.fa-instagram:hover {
+    color: $instagram;
+    cursor: pointer;
+}
+
+.fa-twitter:hover {
+    color: $black;
+    cursor: pointer;
+}
+
+.fa-youtube-play:hover {
+    color: $red;
+    cursor: pointer;
+}
+
+.fa-linkedin-square:hover {
+    color: $linkedin;
+    cursor: pointer;
+}
+
+i {
+    transition: 1s;
+}
+
+button:hover {
+    box-shadow: 0px 0px 10px $black;
+    color: $black !important;
+}
+
+.model,
+.form {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 99;
+    background: #000000c8;
+    display: none;
+
+    .model-container {
+        margin: 1% auto;
+        background: $white;
+        border-radius: 5px;
+        width: 700px;
+
+        .model-head {
+            background: $nav-color;
+            padding: 10px;
+            border-radius: 5px 5px 0px 0px;
+
+            h2 {
+                padding: 10px;
+                color: $primey-color;
+                font-weight: bolder;
+                margin: 0px;
+            }
+        }
+
+        .model-content {
+
+            p {
+                padding: 10px;
+                font-size: $font;
+            }
+        }
+    }
+
+}
+
+// .form-container {
+//     width: 700px;
+//     margin: 0px auto;
+//     padding: 10px 20px;
+//     border-radius: 10px;
+//     background: $white;
+
+//     .form-head {
+//         h2 {
+//             color: $primey-color;
+//             font-weight: bolder;
+//             font-size: $font+25;
+//         }
+//     }
+
+//     .form-content {
+//         p {
+//             font-size: $font+15;
+//             font-weight: bolder;
+//             overflow: auto;
+
+//             span {
+//                 font-size: $font+10;
+//                 font-weight: normal;
+
+//             }
+//         }
+//     }
+// }
+
+.form-container {
+    background: $white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 20px $white;
+    width: 350px;
+
+
+    h2 {
+        text-align: center;
+        font-weight: bold;
+        text-shadow: -4px 4px 3px $black;
+        color: $primey-color;
+        font-size: $font+25;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: $font+5;
+        margin: 4% 0px;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        font-size: $font+7;
+        margin-top: 10px;
+    }
+}
